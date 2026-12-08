@@ -19,7 +19,7 @@
 :root{color-scheme:light;--choc:#2b1d17;--choc2:#3a2820;--vison:#a8927f;--vison2:#c9b8a6;--sand:#e8dccd;--cream:#f5eee5;--ink:#2b1d17;--muted:#6f5a4c;--terra:#b7714f;--glow:#e3b58f}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body.exp nav{display:none}
+
 html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--cream);color:var(--ink);font:300 16.5px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:400;margin:0;line-height:1.05;text-wrap:balance}
@@ -94,38 +94,15 @@ legend{font-size:14px;letter-spacing:.06em;margin-bottom:8px}
 .err{color:#8a2f1d;font-size:14px;min-height:1em}
 
 /* regalos */
-.gift{display:inline-grid;gap:10px;margin-top:30px;padding:28px 40px;border:1px solid rgba(201,184,166,.45);border-radius:18px;text-decoration:none}
-.gift h3{font-size:26px}
-.gift .lnk{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--vison2)}
-.gift:hover{background:rgba(255,255,255,.05)}
-
-/* experiencias view */
-#experiencias{display:none}
-body.exp #experiencias{display:block}
-body.exp main{display:none}
-.exhead{background:var(--choc);color:var(--cream);text-align:center;padding:110px 18px 56px}
-.exhead p{max-width:560px;margin:14px auto 0;color:var(--vison2)}
-.exgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px;max-width:1080px}#libreW[hidden]{display:none!important}.ph{position:relative}.ph img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}.cr{position:absolute;right:8px;bottom:6px;font-size:11px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7);text-decoration:none;opacity:.85}.tierh{font:400 28px "Bodoni Moda",serif;text-align:center;margin-bottom:16px;display:flex;align-items:center;gap:16px;white-space:nowrap}.tierh::before,.tierh::after{content:"";flex:1;height:1px;background:var(--vison2)}
-.ex{display:flex;flex-direction:column;background:#fffaf4;border:1px solid var(--vison2);border-radius:16px;overflow:hidden}
-.ex svg,.ex img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.ex .b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
-.ex .cat{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--vison)}
-.ex p{margin:0;color:var(--muted);font-size:15px;flex:1}
-.ex .price{font:400 26px "Bodoni Moda",serif;white-space:nowrap;margin:10px 0 12px}
-.ex .btn{width:100%}
-.back{position:fixed;top:12px;left:12px;z-index:25}
-
-/* modal */
-dialog{border:0;border-radius:20px;padding:0;max-width:min(520px,94vw);width:100%;background:var(--cream);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35)}
-dialog::backdrop{background:rgba(28,19,15,.7)}
-.mh{background:var(--choc);color:var(--cream);padding:26px 26px 22px;position:relative}
-.mh .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:inherit;font-size:22px;cursor:pointer}
-.mb{padding:22px 26px 26px}
-.acct{border:1px solid var(--vison2);border-radius:12px;padding:14px 16px;margin-bottom:12px;font-size:15px}
-.acct div{display:flex;justify-content:space-between;align-items:center;gap:8px 12px;flex-wrap:wrap}
-.acct b{font-weight:500}
-.copy{min-height:36px;padding:4px 14px;font-size:11px}
-.mb form{margin-top:16px}.wa{font-size:15px;margin:4px 0 8px}.wa .btn{margin-top:8px}
+.cuentas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:34px auto 0;max-width:720px;text-align:left}
+.acct{border:1px solid rgba(201,184,166,.45);border-radius:18px;padding:22px 22px 20px;font-size:15px;line-height:1.7;background:rgba(255,255,255,.03)}
+.acct h3{font-size:24px;margin:0 0 2px}.acct .cur{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--glow);margin-bottom:12px}
+.acct .row{display:flex;justify-content:space-between;align-items:center;gap:4px 12px;flex-wrap:wrap}
+.acct .k{color:var(--vison2)}.acct .v{word-break:break-all}.tbd{opacity:.55;font-style:italic}
+.copy{min-height:34px;padding:4px 14px;font-size:11px;color:var(--cream);border-color:rgba(201,184,166,.6)}
+.gmsg{max-width:520px;margin:40px auto 0;text-align:left}.gmsg h3{text-align:center;font-size:24px}.gmsg>p{text-align:center;color:var(--vison2);margin:6px 0 16px}
+.gmsg label{color:var(--vison2)}.gmsg .err{color:var(--glow)}.gmsg .btn{width:100%}
+@media(max-width:640px){.cuentas{grid-template-columns:minmax(0,1fr)}}
 
 footer{text-align:center;padding:56px 18px 64px;background:#1c130f;color:var(--vison2)}
 footer .n{font:400 34px "Bodoni Moda",serif;color:var(--cream)}
@@ -140,13 +117,41 @@ footer .n{font:400 34px "Bodoni Moda",serif;color:var(--cream)}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="sol" viewBox="0 -8 200 88"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
-<path d="M131 26 A10 10 0 0 1 151 26" fill="currentColor" fill-opacity=".15"/><path d="M128 20 l-4 -3 M134 14 l-2 -4 M141 12 v-5 M148 14 l2 -4 M154 20 l4 -3" stroke-width=".9"/>
-<path d="M30 64 V30 H170 V64"/><path d="M28 26 H172 M28 26 V30 H172 V26 M32 33 H168" />
-<path d="M30 59 H86 M114 59 H170" stroke-width=".7" opacity=".7"/>
-<path d="M41 58 V43 A7 7 0 0 1 55 43 V58"/><path d="M48 37 V58 M41 47 H55 M41 52.5 H55" stroke-width=".6" opacity=".7"/><path d="M41 58 H55" stroke-width=".8"/><path d="M67 58 V43 A7 7 0 0 1 81 43 V58"/><path d="M74 37 V58 M67 47 H81 M67 52.5 H81" stroke-width=".6" opacity=".7"/><path d="M67 58 H81" stroke-width=".8"/><path d="M119 58 V43 A7 7 0 0 1 133 43 V58"/><path d="M126 37 V58 M119 47 H133 M119 52.5 H133" stroke-width=".6" opacity=".7"/><path d="M119 58 H133" stroke-width=".8"/><path d="M145 58 V43 A7 7 0 0 1 159 43 V58"/><path d="M152 37 V58 M145 47 H159 M145 52.5 H159" stroke-width=".6" opacity=".7"/><path d="M145 58 H159" stroke-width=".8"/><path d="M92.5 61 V42.5 A7.5 7.5 0 0 1 107.5 42.5 V61"/><path d="M100 43 V61 M92.5 50 H107.5" stroke-width=".6" opacity=".7"/><path d="M90 61 H110 M88 63 H112" stroke-width=".9"/><path d="M59 61 V38 H63 V61 M58 38 H64" stroke-width=".8"/><path d="M85 61 V38 H89 V61 M84 38 H90" stroke-width=".8"/><path d="M111 61 V38 H115 V61 M110 38 H116" stroke-width=".8"/><path d="M137 61 V38 H141 V61 M136 38 H142" stroke-width=".8"/><path d="M87 41 v2 M85.7 43 h2.6 l-.6 3 h-1.4z" stroke-width=".7" fill="currentColor" fill-opacity=".35"/><path d="M113 41 v2 M111.7 43 h2.6 l-.6 3 h-1.4z" stroke-width=".7" fill="currentColor" fill-opacity=".35"/>
-<path d="M85 34 H115" stroke-width="1.6"/><path d="M87 34 Q100 50 113 34 Q100 44 87 34Z" fill="currentColor" fill-opacity=".12" stroke-width=".8"/><path d="M87 34 Q84 50 86 64 H90 Q89 48 90 35 M113 34 Q116 50 114 64 H110 Q111 48 110 35" fill="currentColor" fill-opacity=".12" stroke-width=".8"/>
-<path d="M82 64 l1 -6 M84 64 l3 -7 M83 64 l-1 -7 M80 64 l-2 -5" stroke-width=".7"/><path d="M117 64 l-1 -6 M118 64 l2 -7 M119 64 l4 -5 M116 64 l-3 -5" stroke-width=".7"/>
-<path d="M14 64 Q17 37.0 15.5 10" stroke-width="2.0"/><path d="M15.5 10 q-8.0 -1.0 -16.0 4.0"/><path d="M15.5 10 q8.0 -1.0 16.0 4.0"/><path d="M15.5 10 q-6.0 -9.0 -12.0 -4.0"/><path d="M15.5 10 q6.0 -9.0 12.0 -4.0"/><path d="M15.5 10 q-2.5 -14.0 -5.0 -9.0"/><path d="M15.5 10 q3.0 -14.0 6.0 -9.0"/><path d="M15.5 10 q-7.0 6.0 -14.0 11.0"/><path d="M15.5 10 q7.0 6.0 14.0 11.0"/><path d="M26 64 Q23 42.0 24.5 20" stroke-width="1.6"/><path d="M24.5 20 q-6.0 -0.8 -12.0 3.0"/><path d="M24.5 20 q6.0 -0.8 12.0 3.0"/><path d="M24.5 20 q-4.5 -6.8 -9.0 -3.0"/><path d="M24.5 20 q4.5 -6.8 9.0 -3.0"/><path d="M24.5 20 q-1.9 -10.5 -3.8 -6.8"/><path d="M24.5 20 q2.2 -10.5 4.5 -6.8"/><path d="M24.5 20 q-5.2 4.5 -10.5 8.2"/><path d="M24.5 20 q5.2 4.5 10.5 8.2"/><path d="M186 64 Q183 37.0 184.5 10" stroke-width="2.0"/><path d="M184.5 10 q-8.0 -1.0 -16.0 4.0"/><path d="M184.5 10 q8.0 -1.0 16.0 4.0"/><path d="M184.5 10 q-6.0 -9.0 -12.0 -4.0"/><path d="M184.5 10 q6.0 -9.0 12.0 -4.0"/><path d="M184.5 10 q-2.5 -14.0 -5.0 -9.0"/><path d="M184.5 10 q3.0 -14.0 6.0 -9.0"/><path d="M184.5 10 q-7.0 6.0 -14.0 11.0"/><path d="M184.5 10 q7.0 6.0 14.0 11.0"/><path d="M174 64 Q177 42.0 175.5 20" stroke-width="1.6"/><path d="M175.5 20 q-6.0 -0.8 -12.0 3.0"/><path d="M175.5 20 q6.0 -0.8 12.0 3.0"/><path d="M175.5 20 q-4.5 -6.8 -9.0 -3.0"/><path d="M175.5 20 q4.5 -6.8 9.0 -3.0"/><path d="M175.5 20 q-1.9 -10.5 -3.8 -6.8"/><path d="M175.5 20 q2.2 -10.5 4.5 -6.8"/><path d="M175.5 20 q-5.2 4.5 -10.5 8.2"/><path d="M175.5 20 q5.2 4.5 10.5 8.2"/><g opacity=".55"><path d="M58 26 Q61 18.0 59.5 10" stroke-width="1.3"/><path d="M59.5 10 q-5.6 -0.7 -11.2 2.8"/><path d="M59.5 10 q5.6 -0.7 11.2 2.8"/><path d="M59.5 10 q-4.2 -6.3 -8.4 -2.8"/><path d="M59.5 10 q4.2 -6.3 8.4 -2.8"/><path d="M59.5 10 q-1.8 -9.8 -3.5 -6.3"/><path d="M59.5 10 q2.1 -9.8 4.2 -6.3"/><path d="M59.5 10 q-4.9 4.2 -9.8 7.7"/><path d="M59.5 10 q4.9 4.2 9.8 7.7"/><path d="M118 26 Q115 17.0 116.5 8" stroke-width="1.3"/><path d="M116.5 8 q-6.0 -0.8 -12.0 3.0"/><path d="M116.5 8 q6.0 -0.8 12.0 3.0"/><path d="M116.5 8 q-4.5 -6.8 -9.0 -3.0"/><path d="M116.5 8 q4.5 -6.8 9.0 -3.0"/><path d="M116.5 8 q-1.9 -10.5 -3.8 -6.8"/><path d="M116.5 8 q2.2 -10.5 4.5 -6.8"/><path d="M116.5 8 q-5.2 4.5 -10.5 8.2"/><path d="M116.5 8 q5.2 4.5 10.5 8.2"/></g><path d="M2 64 H198"/><path d="M30 70 Q100 67 170 70 M60 75 Q100 73 140 75" opacity=".5"/>
+<path d="M128 20 A11 11 0 0 1 150 20" fill="currentColor" fill-opacity=".15"/><path d="M125 13 l-4 -3 M131 7 l-2 -4 M139 4 v-5 M147 7 l2 -4 M153 13 l4 -3" stroke-width=".9"/>
+<path d="M22 20 H178 M22 22.5 H178" stroke-width="1"/><path d="M24 22.5 V27 H176 V22.5" stroke-width=".8"/><path d="M22 27 H178"/>
+<path d="M24 27 V60 M176 27 V60"/><path d="M24 55 H176" stroke-width=".7"/><path d="M22 60 H178"/>
+<path d="M30 55 V40 A10 10 0 0 1 50 40 V55"/>
+<path d="M40 30 V55 M30 46 H50 M30 52 H50" stroke-width=".5" opacity=".7"/>
+<path d="M32 36 H48" stroke-width=".5" opacity=".6"/>
+<path d="M60 55 V40 A10 10 0 0 1 80 40 V55"/>
+<path d="M70 30 V55 M60 46 H80 M60 52 H80" stroke-width=".5" opacity=".7"/>
+<path d="M62 36 H78" stroke-width=".5" opacity=".6"/>
+<path d="M90 60 V40 A10 10 0 0 1 110 40 V60"/>
+<path d="M100 30 V60 M90 46 H110 M90 50 H110" stroke-width=".5" opacity=".7"/>
+
+<path d="M100 30 l-6 -1 M100 30 l6 -1 M100 30 l-9 6 M100 30 l9 6" stroke-width=".45" opacity=".6"/>
+<path d="M120 55 V40 A10 10 0 0 1 140 40 V55"/>
+<path d="M130 30 V55 M120 46 H140 M120 52 H140" stroke-width=".5" opacity=".7"/>
+<path d="M122 36 H138" stroke-width=".5" opacity=".6"/>
+<path d="M150 55 V40 A10 10 0 0 1 170 40 V55"/>
+<path d="M160 30 V55 M150 46 H170 M150 52 H170" stroke-width=".5" opacity=".7"/>
+<path d="M152 36 H168" stroke-width=".5" opacity=".6"/>
+<path d="M52.5 55 V39 M57.5 55 V39 M51.5 39 H58.5" stroke-width=".8"/>
+<path d="M82.5 55 V39 M87.5 55 V39 M81.5 39 H88.5" stroke-width=".8"/>
+<path d="M112.5 55 V39 M117.5 55 V39 M111.5 39 H118.5" stroke-width=".8"/>
+<path d="M142.5 55 V39 M147.5 55 V39 M141.5 39 H148.5" stroke-width=".8"/>
+<path d="M89 61.5 H111 M87 63 H113" stroke-width=".8"/>
+<path d="M85 33 v2 M83.7 35 h2.6 l-.6 3 h-1.4z" stroke-width=".7" fill="currentColor" fill-opacity=".35"/>
+<path d="M115 33 v2 M113.7 35 h2.6 l-.6 3 h-1.4z" stroke-width=".7" fill="currentColor" fill-opacity=".35"/>
+<path d="M64 31 H136" stroke-width="1.8"/>
+<path d="M68 31 Q100 52 132 31 Q100 43 68 31Z" fill="currentColor" fill-opacity=".14" stroke-width=".8"/>
+<path d="M66 31 Q63 50 65 64 H71 Q69 48 70 32 M134 31 Q137 50 135 64 H129 Q131 48 130 32" fill="currentColor" fill-opacity=".14" stroke-width=".8"/>
+<path d="M59 64 q0 -6 -.5 -11 M59 64 q1 -5 3 -10 M59 64 q-1 -5 -3.5 -9 M59 64 q2 -3 5.5 -7 M59 64 q-2 -3 -6 -6" stroke-width=".7"/><path d="M58.5 53 v-1.5 M62 54 l.6 -1.4 M55.5 55 l-.6 -1.4" stroke-width="1.4" opacity=".7"/>
+<path d="M141 64 q0 -6 -.5 -11 M141 64 q1 -5 3 -10 M141 64 q-1 -5 -3.5 -9 M141 64 q2 -3 5.5 -7 M141 64 q-2 -3 -6 -6" stroke-width=".7"/><path d="M140.5 53 v-1.5 M144 54 l.6 -1.4 M137.5 55 l-.6 -1.4" stroke-width="1.4" opacity=".7"/>
+<g opacity=".55"><path d="M30 64 Q28 39.0 29.0 14" stroke-width="1.4"/><path d="M29.0 14 q-5.6 -0.7 -11.2 2.8"/><path d="M29.0 14 q5.6 -0.7 11.2 2.8"/><path d="M29.0 14 q-4.2 -6.3 -8.4 -2.8"/><path d="M29.0 14 q4.2 -6.3 8.4 -2.8"/><path d="M29.0 14 q-1.8 -9.8 -3.5 -6.3"/><path d="M29.0 14 q2.1 -9.8 4.2 -6.3"/><path d="M29.0 14 q-4.9 4.2 -9.8 7.7"/><path d="M29.0 14 q4.9 4.2 9.8 7.7"/><path d="M29.0 14 q-6.3 1.4 -11.9 6.3"/><path d="M29.0 14 q6.3 1.4 11.9 6.3"/><path d="M171 64 Q173 38.0 172.0 12" stroke-width="1.4"/><path d="M172.0 12 q-6.0 -0.8 -12.0 3.0"/><path d="M172.0 12 q6.0 -0.8 12.0 3.0"/><path d="M172.0 12 q-4.5 -6.8 -9.0 -3.0"/><path d="M172.0 12 q4.5 -6.8 9.0 -3.0"/><path d="M172.0 12 q-1.9 -10.5 -3.8 -6.8"/><path d="M172.0 12 q2.2 -10.5 4.5 -6.8"/><path d="M172.0 12 q-5.2 4.5 -10.5 8.2"/><path d="M172.0 12 q5.2 4.5 10.5 8.2"/><path d="M172.0 12 q-6.8 1.5 -12.8 6.8"/><path d="M172.0 12 q6.8 1.5 12.8 6.8"/></g>
+<path d="M15 64 Q18 34.0 16.5 4" stroke-width="2.4"/><path d="M16.5 4 q-6.8 -0.8 -13.6 3.4"/><path d="M16.5 4 q6.8 -0.8 13.6 3.4"/><path d="M16.5 4 q-5.1 -7.6 -10.2 -3.4"/><path d="M16.5 4 q5.1 -7.6 10.2 -3.4"/><path d="M16.5 4 q-2.1 -11.9 -4.2 -7.6"/><path d="M16.5 4 q2.5 -11.9 5.1 -7.6"/><path d="M16.5 4 q-6.0 5.1 -11.9 9.3"/><path d="M16.5 4 q6.0 5.1 11.9 9.3"/><path d="M16.5 4 q-7.6 1.7 -14.4 7.6"/><path d="M16.5 4 q7.6 1.7 14.4 7.6"/>
+<path d="M185 64 Q182 34.0 183.5 4" stroke-width="2.4"/><path d="M183.5 4 q-6.8 -0.8 -13.6 3.4"/><path d="M183.5 4 q6.8 -0.8 13.6 3.4"/><path d="M183.5 4 q-5.1 -7.6 -10.2 -3.4"/><path d="M183.5 4 q5.1 -7.6 10.2 -3.4"/><path d="M183.5 4 q-2.1 -11.9 -4.2 -7.6"/><path d="M183.5 4 q2.5 -11.9 5.1 -7.6"/><path d="M183.5 4 q-6.0 5.1 -11.9 9.3"/><path d="M183.5 4 q6.0 5.1 11.9 9.3"/><path d="M183.5 4 q-7.6 1.7 -14.4 7.6"/><path d="M183.5 4 q7.6 1.7 14.4 7.6"/>
+<path d="M0 64 H200"/><path d="M30 70 Q100 67 170 70 M60 75 Q100 73 140 75" opacity=".5"/>
 </g></symbol>
 </svg>
 
@@ -214,8 +219,24 @@ footer .n{font:400 34px "Bodoni Moda",serif;color:var(--cream)}
   <div class="narrow">
     <svg class="palapa" viewBox="0 0 200 88"><use href="#sol"/></svg>
     <h2>Regalos</h2>
-    <p>¡Para nosotros lo más importante es compartir este momento con vos!<br>Si querés hacernos un regalo, te dejamos nuestra lista:</p>
-    <a class="gift" href="#experiencias"><h3>Luna de Miel · Sudáfrica</h3><span class="lnk">Ver experiencias para regalar →</span></a>
+    <p>¡Para nosotros lo más importante es compartir este momento con vos!<br>Pero si querés ayudarnos con nuestra luna de miel, te dejamos los datos de nuestras cuentas:</p>
+  </div>
+  <div class="wrap">
+    <div class="cuentas">
+      <div class="acct"><div class="cur">ARS</div><h3>Pesos</h3><div class="row"><span><span class="k">Banco:</span> <span class="v tbd" data-f>a completar</span></span></div><div class="row"><span><span class="k">Titular:</span> <span class="v tbd" data-f>a completar</span></span></div><div class="row"><span><span class="k">CBU:</span> <span class="v tbd" data-f>a completar</span></span><button class="btn copy" data-l="Copiar" hidden>Copiar</button></div><div class="row"><span><span class="k">Alias:</span> <span class="v tbd" data-f>a completar</span></span><button class="btn copy" data-l="Copiar" hidden>Copiar</button></div></div>
+      <div class="acct"><div class="cur">USD</div><h3>Dólares</h3><div class="row"><span><span class="k">Banco:</span> <span class="v tbd" data-f>a completar</span></span></div><div class="row"><span><span class="k">Titular:</span> <span class="v tbd" data-f>a completar</span></span></div><div class="row"><span><span class="k">CBU:</span> <span class="v tbd" data-f>a completar</span></span><button class="btn copy" data-l="Copiar" hidden>Copiar</button></div><div class="row"><span><span class="k">Alias:</span> <span class="v tbd" data-f>a completar</span></span><button class="btn copy" data-l="Copiar" hidden>Copiar</button></div></div>
+    </div>
+    <div class="gmsg">
+      <h3>¿Nos dejás un mensaje?</h3>
+      <p>Si nos hiciste un regalo, contanos quién sos.</p>
+      <form id="gform" novalidate>
+        <label>Tu nombre<input name="nombre" required></label>
+        <label>Un mensaje para Leo &amp; Manu<textarea name="mensaje"></textarea></label>
+        <div class="err" id="gErr" role="alert"></div>
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+      <div class="ok" id="gOk" role="status"><h3>¡Muchas gracias por tu regalo para nuestra luna de miel!</h3></div>
+    </div>
   </div>
 </section>
 
@@ -227,36 +248,6 @@ footer .n{font:400 34px "Bodoni Moda",serif;color:var(--cream)}
 </section>
 </main>
 
-<section id="experiencias" aria-label="Experiencias para regalar">
-  <a class="btn solid back" href="#regalos">← Volver</a>
-  <div class="exhead">
-    <div class="small">Luna de miel</div>
-    <h2 style="margin-top:12px">Sudáfrica &amp; Isla Mauricio</h2>
-    <p>Elegí una experiencia para regalarnos en nuestro viaje.</p>
-  </div>
-  <div class="band sand"><div class="wrap exgrid" id="exgrid"></div></div>
-</section>
-
-<dialog id="dlg" aria-labelledby="dlgT">
-  <div class="mh"><button class="x" id="dlgX" aria-label="Cerrar">✕</button><div class="small" id="dlgCat"></div><h3 id="dlgT" style="font-size:28px;margin-top:8px"></h3><div id="dlgP" style="margin-top:6px"></div></div>
-  <div class="mb">
-    <div class="small" style="font-size:12px;margin-bottom:10px">Datos para transferir</div>
-    <div class="acct">
-      <div><b>Banco Santander · pesos y dólares</b></div>
-      Titular: Manuela Bustamante<br>CUIT/CUIL: 27-39624311-9<br>Sucursal: 029 - Av. Santa Fe<br>Cuenta única: 029-030269/4
-      <div style="margin-top:10px"><span>CBU: 0720029888000003026940</span><button class="btn copy" data-copy="0720029888000003026940" data-l="Copiar CBU">Copiar CBU</button></div>
-      <div style="margin-top:6px"><span>Alias: BAR.PODER.VERDE</span><button class="btn copy" data-copy="BAR.PODER.VERDE" data-l="Copiar alias">Copiar alias</button></div>
-    </div>
-    <form id="gform" novalidate>
-      <label>Tu nombre<input name="nombre" required></label>
-      <div id="libreW" hidden style="display:grid;grid-template-columns:110px 1fr;gap:10px"><label>Moneda<select name="moneda"><option>USD</option><option>ARS</option></select></label><label>Monto<input name="libre" type="number" min="1" inputmode="numeric"></label></div>
-      <label>Un mensaje para Leo &amp; Manu<textarea name="mensaje"></textarea></label>
-      <div class="err" id="gErr" role="alert"></div>
-      <button class="btn solid" type="submit">Enviar</button>
-    </form>
-    <div class="ok" id="gOk" role="status"><h3>¡Muchas gracias por tu regalo para nuestra luna de miel!</h3></div>
-  </div>
-</dialog>
 
 <footer><div class="n">Manu <span class="amp">&amp;</span> Leo</div><div class="small" style="margin-top:10px;font-size:12px">13 · 02 · 2027 · Estancia Causana</div></footer>
 
@@ -270,7 +261,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">"
 
 // nav + countdown
 const nav = $("#nav");
-const onScroll = () => nav.classList.toggle("on", scrollY > 40 || document.body.classList.contains("exp"));
+const onScroll = () => nav.classList.toggle("on", scrollY > 40);
 addEventListener("scroll", onScroll, {passive:true}); onScroll();
 const target = new Date("2027-02-13T16:30:00-03:00").getTime();
 const tick = () => {
@@ -335,97 +326,9 @@ $("#rsvp").addEventListener("submit", async e => {
   catch { $("#rsvpErr").textContent = "No se pudo enviar. Probá de nuevo en un ratito."; b.disabled = false; b.textContent = "Confirmar asistencia"; }
 });
 
-// experiencias
-const SKY = (a,b) => `<defs><linearGradient id="g${a.slice(1)}${b.slice(1)}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="320" height="180" fill="url(#g${a.slice(1)}${b.slice(1)})"/>`;
-const SUN = (x,y,r=20,c="#f6dcbc") => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
-const PALM = (x,y,s=1,c="#2b1d17") => `<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke="${c}" stroke-linecap="round"><path d="M0 0 Q6 -40 2 -80" stroke-width="5"/><g stroke-width="3"><path d="M2 -80 q-18 -8 -34 6"/><path d="M2 -80 q18 -8 34 6"/><path d="M2 -80 q-14 -16 -30 -12"/><path d="M2 -80 q14 -18 30 -12"/><path d="M2 -80 q-4 -14 -10 -22"/><path d="M2 -80 q-20 4 -28 20"/><path d="M2 -80 q20 4 28 20"/></g></g>`;
-const ACACIA = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})" fill="#2b1d17"><path d="M-2 0 L-1 -34 L-12 -44 L-9 -45 L0 -38 L4 -48 L7 -47 L3 -36 L2 0Z"/><ellipse cx="-4" cy="-50" rx="34" ry="7"/><ellipse cx="6" cy="-55" rx="22" ry="5"/></g>`;
-const ART = {
-  cape:  () => SKY("#e7b48f","#f4dcc6") + SUN(250,70,22) + `<path d="M0 118 L40 96 L70 64 L190 62 L214 84 L260 92 L320 110 V180 H0Z" fill="#7d5a47"/><path d="M70 64 L190 62" stroke="#5d4031" stroke-width="2"/><path d="M0 128 H320 V180 H0Z" fill="#a98471"/><g fill="#f4dcc6" opacity=".8">${[20,44,66,92,118,150,182,214,240,270,296].map((x,i)=>`<rect x="${x}" y="${120-(i%3)*4}" width="10" height="${8+(i%3)*4}"/>`).join("")}</g><path d="M0 146 Q80 140 160 146 T320 146 V180 H0Z" fill="#5d4031"/>`,
-  vines: () => SKY("#e9bf98","#f6e4d1") + SUN(80,62,18) + `<path d="M0 104 Q60 70 130 92 Q200 60 320 96 V180 H0Z" fill="#9b7b66"/><g transform="translate(196 84)"><path d="M0 26 V8 H44 V26Z" fill="#f6efe6"/><path d="M14 8 Q22 -8 30 8Z" fill="#f6efe6"/><path d="M-3 9 H47" stroke="#5d4031" stroke-width="2"/><rect x="19" y="14" width="6" height="12" fill="#5d4031"/></g><path d="M0 120 Q160 100 320 122 V180 H0Z" fill="#7d5a47"/>${[0,1,2,3,4].map(i=>`<path d="M${-20+i*10} 180 Q${100+i*30} ${128+i*2} ${340} ${124+i*12}" stroke="#4a3328" stroke-width="3" stroke-dasharray="2 6" fill="none"/>`).join("")}`,
-  sea:   () => SKY("#e2ad8a","#f3dccb") + SUN(170,96,26) + `<path d="M0 72 Q40 66 70 84 L90 100 H0Z" fill="#5d4031"/><path d="M0 100 H320 V180 H0Z" fill="#8a6a58"/>${[112,126,142,160].map((y,i)=>`<path d="M${i*14} ${y} q20 -5 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#e8c9ad" stroke-width="1.5" fill="none" opacity="${.9-i*.15}"/>`).join("")}<path d="M220 124 q10 -16 22 0 Z M250 132 q8 -12 18 0Z" fill="#2b1d17"/>`,
-  elephant: () => SKY("#e6ae84","#f4d8bd") + SUN(240,82,30) + `<path d="M0 132 H320 V180 H0Z" fill="#8a6a58"/><ellipse cx="40" cy="132" rx="50" ry="14" fill="#6b4c3c"/><ellipse cx="290" cy="130" rx="44" ry="12" fill="#6b4c3c"/><g fill="#2b1d17" transform="translate(150 70)"><path d="M0 22 Q4 0 34 0 Q62 0 68 22 L68 64 H58 L56 42 H18 L16 64 H6 L6 40 Q-4 46 -10 60 Q-14 66 -18 60 Q-8 40 -4 26Z"/><path d="M6 14 Q-2 10 -4 26 Q2 34 12 30Z" fill="#4a3328"/><path d="M68 22 q8 6 6 20" stroke="#2b1d17" stroke-width="2" fill="none"/></g><g fill="#2b1d17" transform="translate(96 104) scale(.5)"><path d="M0 22 Q4 0 34 0 Q62 0 68 22 L68 64 H58 L56 42 H18 L16 64 H6 L6 40 Q-4 46 -10 60 Q-14 66 -18 60 Q-8 40 -4 26Z"/></g>`,
-  kruger: () => SKY("#d99a6f","#f2d0b2") + SUN(110,92,34,"#f8d8b0") + `<path d="M0 128 H320 V180 H0Z" fill="#7d5a47"/>` + ACACIA(70,132,1.1) + ACACIA(270,130,.7) + `<g fill="#2b1d17" transform="translate(190 52)"><path d="M10 0 l10 4 l-4 4 l-2 22 l14 30 l14 0 l4 18 v28 h-4 l-2 -24 l-8 0 l-2 24 h-4 l0 -26 l-10 -2 l-2 28 h-4 v-30 l-4 26 h-4 l2 -34 l-2 -30 l2 -24 l-4 -4 z"/></g>`,
-  mauritius: () => SKY("#e8b48e","#f5e2d0") + SUN(200,90,24) + `<path d="M140 104 L190 54 L216 72 L250 104Z" fill="#6b4c3c"/><path d="M0 104 H320 V180 H0Z" fill="#9fb3ad"/><path d="M0 122 Q160 112 320 126 V180 H0Z" fill="#7f9994"/><path d="M0 150 Q120 140 200 150 Q260 156 320 148 V180 H0Z" fill="#ead8c3"/>` + PALM(56,152,.85) + PALM(84,156,.6),
-  boat: () => SKY("#e3a985","#f4dccb") + SUN(110,96,26) + `<path d="M0 104 H320 V180 H0Z" fill="#8f9f98"/>${[118,134,152].map(y=>`<path d="M0 ${y} q20 -4 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke="#d9cbbb" stroke-width="1.4" fill="none"/>`).join("")}<g fill="#2b1d17"><path d="M200 112 H262 L254 122 H208Z"/><path d="M228 110 V48 L258 108Z" fill="#f6efe6"/><path d="M226 108 L226 58 L204 106Z" fill="#efe2d3"/></g>`,
-  plane: () => SKY("#d9a07a","#f3d9c4") + SUN(240,120,40,"#f6dcbc") + `<g fill="#f7efe6" opacity=".9"><ellipse cx="70" cy="140" rx="70" ry="16"/><ellipse cx="150" cy="150" rx="80" ry="18"/><ellipse cx="270" cy="152" rx="70" ry="14"/></g><g fill="#2b1d17" transform="translate(150 66) rotate(-12)"><path d="M-60 0 Q-60 -6 -50 -6 H40 Q56 -6 60 0 Q56 6 40 6 H-50 Q-60 6 -60 0Z"/><path d="M-10 -4 L-30 -36 H-20 L14 -4Z M-10 4 L-30 36 H-20 L14 4Z M-50 -4 L-58 -22 H-52 L-40 -4Z"/></g><path d="M40 92 Q90 86 110 76" stroke="#fff" stroke-width="2" stroke-dasharray="4 6" fill="none" opacity=".8"/>`,
-  libre: () => `<rect width="320" height="180" fill="#3a2820"/><use href="#sol" x="50" y="40" width="220" height="97" color="#e3b58f"/>`
-};
-// fotos: Wikimedia Commons (licencias libres). Si no cargan, se muestra la ilustración.
-const EXP = [
-  {"g": "libre", "cat": "Monto libre", "t": "Monto libre", "d": "Elegí vos el monto, en dólares o en pesos, para seguir sumando experiencias juntos.", "p": 0, "a": "libre", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Acacia_trees_on_the_savannah_(47940414406).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Acacia_trees_on_the_savannah_(47940414406).jpg"},
-  {"g": "cape", "cat": "Cape Town", "t": "Teleférico a Table Mountain", "d": "Ida y vuelta para los dos y un café arriba, mirando Cape Town.", "p": 100, "a": "cape", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Table_Mountain,_Cape_Town_(P1050222).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Table_Mountain,_Cape_Town_(P1050222).jpg"},
-  {"g": "plett", "cat": "Plettenberg Bay", "t": "Avistaje de delfines y ballenas", "d": "Salida en barco por la bahía para los dos.", "p": 150, "a": "sea", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Whale_Rock_Beach,_Plettenberg_Bay.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Whale_Rock_Beach,_Plettenberg_Bay.jpg"},
-  {"g": "mau", "cat": "Isla Mauricio", "t": "Catamarán a Île aux Cerfs", "d": "Día completo de navegación con almuerzo para los dos.", "p": 200, "a": "boat", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%8Ele_aux_Cerfs,_Mauritius.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_aux_Cerfs,_Mauritius.jpg"},
-  {"g": "cape", "cat": "Cape Town", "t": "Tour por la península del Cabo", "d": "Pingüinos de Boulders y Cabo de Buena Esperanza, con guía.", "p": 250, "a": "sea", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Boulders_beach_Simons_town.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Boulders_beach_Simons_town.jpg"},
-  {"g": "stell", "cat": "Stellenbosch", "t": "Tour de bodegas", "d": "Día completo con traslado y degustaciones en varias bodegas.", "p": 300, "a": "vines", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Stellenbosch_Vineyard.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Stellenbosch_Vineyard.jpg"},
-  {"g": "cape", "cat": "Cape Town", "t": "Cena de pasos con maridaje", "d": "Una cena especial en uno de los mejores restaurantes de la ciudad.", "p": 350, "a": "cape", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/CT_-_Table_Mountain_and_Cape_Town_cityscape,_South_Africa,_2017.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:CT_-_Table_Mountain_and_Cape_Town_cityscape,_South_Africa,_2017.jpg"},
-  {"g": "cape", "cat": "Cape Town", "t": "Helicóptero sobre Cape Town", "d": "Vuelo de 20 minutos para los dos sobre la montaña y la costa.", "p": 400, "a": "cape", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_Table_Mountain,_Cape_Town,_South_Africa.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:View_from_Table_Mountain,_Cape_Town,_South_Africa.jpg"},
-  {"g": "addo", "cat": "Addo Elephant Park", "t": "Safari de día completo en Addo", "d": "Safari guiado con almuerzo entre manadas de elefantes.", "p": 450, "a": "elephant", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Addo_Elephant_National_Park-001.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Addo_Elephant_National_Park-001.jpg"},
-  {"g": "kruger", "cat": "Kruger", "t": "Globo sobre la sabana", "d": "Vuelo en globo al amanecer con desayuno de campo.", "p": 500, "a": "kruger", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Acacia_tree_on_the_savannah_(47940393888).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Acacia_tree_on_the_savannah_(47940393888).jpg"},
-  {"g": "mau", "cat": "Isla Mauricio", "t": "Masajes para dos frente al mar", "d": "Una tarde de spa después de tanta aventura.", "p": 550, "a": "mauritius", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/La-preneuse-beach-mauritius.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:La-preneuse-beach-mauritius.jpg"},
-  {"g": "plett", "cat": "Garden Route", "t": "Auto para la Garden Route", "d": "El alquiler del auto para recorrer la costa de Cape Town a Port Elizabeth.", "p": 600, "a": "sea", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bosluiskop_(ZA),_Robberg_Nature_Reserve,_Strand_--_2024_--_2177-80.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Bosluiskop_(ZA),_Robberg_Nature_Reserve,_Strand_--_2024_--_2177-80.jpg"},
-  {"g": "mau", "cat": "Isla Mauricio", "t": "Catamarán privado con snorkel", "d": "Un día solo para nosotros en la laguna de Blue Bay.", "p": 650, "a": "boat", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Bay_Mauritius_2014.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Blue_Bay_Mauritius_2014.jpg"},
-  {"g": "cape", "cat": "Cape Town", "t": "Noche de hotel en Cape Town", "d": "Una de nuestras primeras noches de casados frente al mar.", "p": 700, "a": "cape", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Camps_Bay,_Cape_Town,_South_Africa.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Camps_Bay,_Cape_Town,_South_Africa.jpg"},
-  {"g": "plett", "cat": "Plettenberg Bay", "t": "Noche frente al mar en Plettenberg", "d": "Una noche en un hotel con vista a la bahía.", "p": 750, "a": "sea", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Robberg_Nature_Reserve,_Plettenberg_Bay_-_53147415480.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Robberg_Nature_Reserve,_Plettenberg_Bay_-_53147415480.jpg"},
-  {"g": "kruger", "cat": "Kruger", "t": "Safari privado de día completo", "d": "Vehículo y guía solo para nosotros, buscando a los Big Five.", "p": 800, "a": "kruger", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/South_Africa_Safari_-_Djuma_Game_Reserve_-_Sabi_Sand_-_Kruger_National_Park_(5586432004).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:South_Africa_Safari_-_Djuma_Game_Reserve_-_Sabi_Sand_-_Kruger_National_Park_(5586432004).jpg"},
-  {"g": "mau", "cat": "Isla Mauricio", "t": "Hidroavión sobre Le Morne", "d": "Ver desde el aire la famosa cascada submarina.", "p": 850, "a": "mauritius", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_the_peninsula_Le_Morne_in_Mauritius_(53698115579).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_peninsula_Le_Morne_in_Mauritius_(53698115579).jpg"},
-  {"g": "stell", "cat": "Winelands", "t": "Noche en una bodega", "d": "Dormir entre viñedos, con cena y desayuno.", "p": 900, "a": "vines", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/South_Africa-Franschhoek-001.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:South_Africa-Franschhoek-001.jpg"},
-  {"g": "mau", "cat": "Isla Mauricio", "t": "Catamarán privado al atardecer", "d": "Navegar solos la costa oeste con cena a bordo.", "p": 950, "a": "boat", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mauritius_sunset,_July_2016.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Mauritius_sunset,_July_2016.jpg"},
-  {"g": "kruger", "cat": "Kruger", "t": "Noche en lodge de safari", "d": "Una noche en la reserva con safaris y comidas incluidas.", "p": 1000, "a": "kruger", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopard_in_a_tree,_Kruger_National_Park_(13878098254).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Leopard_in_a_tree,_Kruger_National_Park_(13878098254).jpg"},
-  {"g": "addo", "cat": "Addo Elephant Park", "t": "Noche en lodge dentro de Addo", "d": "Dormir en el parque, con safari al atardecer incluido.", "p": 1050, "a": "elephant", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/African_elephant_(Addo)_45.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:African_elephant_(Addo)_45.jpg"},
-  {"g": "cape", "cat": "Cape Town", "t": "Dos noches de hotel en Cape Town", "d": "Dos noches en un hotel boutique cerca del Waterfront.", "p": 1100, "a": "cape", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Victoria_Wharf,_V%26A_Waterfront,_Cape_Town_(01).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Victoria_Wharf,_V%26A_Waterfront,_Cape_Town_(01).jpg"},
-  {"g": "mau", "cat": "Isla Mauricio", "t": "Noche de all inclusive en Mauricio", "d": "Una noche en nuestro hotel frente al mar, con todo incluido.", "p": 1150, "a": "mauritius", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_bay_Mauritius_2019-10-01_4.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Blue_bay_Mauritius_2019-10-01_4.jpg"},
-  {"g": "kruger", "cat": "Kruger", "t": "Noche en lodge de lujo", "d": "Una noche en un lodge privado con safaris y comidas incluidas.", "p": 1200, "a": "kruger", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_at_krugerpark.JPG?width=800", "src": "https://commons.wikimedia.org/wiki/File:Lion_at_krugerpark.JPG"},
-  {"g": "stell", "cat": "Stellenbosch", "t": "Dos noches en un wine estate", "d": "Dos noches entre viñedos en los Winelands.", "p": 1250, "a": "vines", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Hartenberg_Wine_Estate,_Stellenbosch,_South_Africa.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Hartenberg_Wine_Estate,_Stellenbosch,_South_Africa.jpg"},
-  {"g": "viaje", "cat": "Vuelos", "t": "Pasajes Kruger – Mauricio", "d": "El vuelo de los dos que nos lleva del safari a la playa.", "p": 1300, "a": "plane", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Le_Morne_Peninsula_in_Mauritius_(53697779236).jpg"},
-  {"g": "addo", "cat": "Addo Elephant Park", "t": "Dos noches en Addo", "d": "Dos noches en un lodge del parque con safaris incluidos.", "p": 1350, "a": "elephant", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Savanna_Elephants_(Loxodonta_africana)_family_drinking_..._(Photo_JC_PLE)_(52843890612).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Savanna_Elephants_(Loxodonta_africana)_family_drinking_..._(Photo_JC_PLE)_(52843890612).jpg"},
-  {"g": "mau", "cat": "Isla Mauricio", "t": "Upgrade a villa con pileta", "d": "Pasar nuestros días en Mauricio en una villa frente al mar.", "p": 1400, "a": "mauritius", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%8Ele_aux_Cerfs,_%C3%AEle_Maurice.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_aux_Cerfs,_%C3%AEle_Maurice.jpg"},
-  {"g": "cape", "cat": "Cape Town", "t": "Tres noches de hotel en Cape Town", "d": "Tres noches para recorrer la ciudad sin apuro.", "p": 1450, "a": "cape", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sea_Point_and_Lion's_Head_(16452250048).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Sea_Point_and_Lion's_Head_(16452250048).jpg"},
-  {"g": "kruger", "cat": "Kruger", "t": "Dos noches de safari en lodge", "d": "Dos noches en la reserva con safaris y comidas incluidas.", "p": 1500, "a": "kruger", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Kruger_Giraffe.JPG?width=800", "src": "https://commons.wikimedia.org/wiki/File:Kruger_Giraffe.JPG"},
-  {"g": "mau", "cat": "Isla Mauricio", "t": "Dos noches de all inclusive", "d": "Dos noches de playa y descanso con todo incluido.", "p": 1550, "a": "mauritius", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Morne,_Mauritius2.JPG?width=800", "src": "https://commons.wikimedia.org/wiki/File:Le_Morne,_Mauritius2.JPG"},
-  {"g": "kruger", "cat": "Kruger", "t": "Dos noches en Sabi Sand", "d": "Dos noches en una de las reservas privadas más lindas de Kruger.", "p": 1600, "a": "kruger", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopard,_Kruger_National_Park.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Leopard,_Kruger_National_Park.jpg"},
-  {"g": "kruger", "cat": "Kruger", "t": "Tres noches de safari", "d": "Tres noches en un lodge con safaris al amanecer y al atardecer.", "p": 1650, "a": "kruger", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheetah_(Kruger_National_Park,_South_Africa,_2001).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Cheetah_(Kruger_National_Park,_South_Africa,_2001).jpg"},
-  {"g": "cape", "cat": "Cape Town", "t": "Tres noches frente al mar", "d": "Tres noches en un hotel con vista al atardecer del Atlántico.", "p": 1700, "a": "cape", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Cape_Town_Sunset_HDR.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Cape_Town_Sunset_HDR.jpg"},
-  {"g": "plett", "cat": "Garden Route", "t": "Tres noches en la Garden Route", "d": "Las noches de nuestro road trip por la costa.", "p": 1750, "a": "sea", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Whale_Rock_Beach,_Plettenberg_Bay.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Whale_Rock_Beach,_Plettenberg_Bay.jpg"},
-  {"g": "mau", "cat": "Isla Mauricio", "t": "Tres noches de all inclusive", "d": "Tres noches de playa y descanso con todo incluido.", "p": 1800, "a": "mauritius", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Bay_Mauritius_(23456132492).jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Blue_Bay_Mauritius_(23456132492).jpg"},
-  {"g": "cape", "cat": "Cape Town", "t": "Cuatro noches en Cape Town", "d": "Toda nuestra estadía en Cape Town.", "p": 1850, "a": "cape", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Cape_Town_skyline_with_Table_Mountain.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Cape_Town_skyline_with_Table_Mountain.jpg"},
-  {"g": "kruger", "cat": "Kruger", "t": "Tres noches en lodge de lujo", "d": "Tres noches en un lodge privado con todo incluido.", "p": 1900, "a": "kruger", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_(Panthera_leo_krugeri)_04.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo_krugeri)_04.jpg"},
-  {"g": "mau", "cat": "Isla Mauricio", "t": "Cuatro noches de all inclusive", "d": "Casi toda nuestra estadía en Mauricio.", "p": 1950, "a": "mauritius", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Morne_Mauritius_tunliweb_03.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Le_Morne_Mauritius_tunliweb_03.jpg"},
-  {"g": "viaje", "cat": "Vuelos", "t": "Pasajes de avión", "d": "Nuestros pasajes para llegar a Sudáfrica y Mauricio.", "p": 2000, "a": "plane", "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ciudad_del_Cabo_desde_Cabeza_de_Le%C3%B3n,_Sud%C3%A1frica,_2018-07-22,_DD_34.jpg?width=800", "src": "https://commons.wikimedia.org/wiki/File:Ciudad_del_Cabo_desde_Cabeza_de_Le%C3%B3n,_Sud%C3%A1frica,_2018-07-22,_DD_34.jpg"}
-];
-const GROUPS = [["todas","Todas"],["cape","Cape Town"],["stell","Stellenbosch"],["plett","Plettenberg Bay"],["addo","Addo"],["kruger","Kruger"],["mau","Isla Mauricio"],["viaje","Vuelos"],["libre","Monto libre"]];
-const fmt = x => x.p ? "USD " + x.p.toLocaleString("es-AR") : "USD o ARS";
-function card(x,i){
-  const ill = `<svg viewBox="0 0 320 180" aria-hidden="true">${ART[x.a]()}</svg>`;
-  const pic = x.img ? `<div class="ph" data-a="${x.a}"><img src="${esc(x.img)}" alt="${esc(x.t)}" loading="lazy" referrerpolicy="no-referrer"><a class="cr" href="${esc(x.src)}">Foto: Wikimedia Commons</a></div>` : ill;
-  return `<article class="ex">${pic}<div class="b"><span class="cat">${esc(x.cat)}</span><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p>
-    <div class="price">${fmt(x)}</div><button class="btn solid" type="button" data-i="${i}">Regalá esta experiencia</button></div></article>`;
-}
-function renderGrid(){
-  $("#exgrid").innerHTML = EXP.map((x,i) => card(x,i)).join("");
-}
-// si la foto no carga (por ejemplo en la vista previa), muestra la ilustración
-$("#exgrid").addEventListener("error", e => {
-  const im = e.target; if (im.tagName !== "IMG") return;
-  const ph = im.closest(".ph"); ph.outerHTML = `<svg viewBox="0 0 320 180" aria-hidden="true">${ART[ph.dataset.a]()}</svg>`;
-}, true);
-renderGrid();
-
-// modal
-const dlg = $("#dlg"); let cur = null;
-$("#exgrid").addEventListener("click", e => {
-  const b = e.target.closest("button[data-i]"); if (!b) return;
-  cur = EXP[+b.dataset.i];
-  $("#dlgCat").textContent = cur.cat; $("#dlgT").textContent = cur.t; $("#dlgP").textContent = fmt(cur);
-  $("#libreW").hidden = !!cur.p; $("#gform").hidden = false; $("#gform").reset(); $("#gErr").textContent = "";
-  const sb = $("#gform button"); sb.disabled = false; sb.textContent = "Enviar";
-  $("#gOk").classList.remove("show");
-  dlg.showModal();
-});
-$("#dlgX").addEventListener("click", () => dlg.close());
-dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
-dlg.addEventListener("click", async e => {
+// regalos
+document.querySelectorAll(".acct .row").forEach(r => { const v = r.querySelector(".v"), b = r.querySelector(".copy"); if (b && !v.classList.contains("tbd")) { b.hidden = false; b.dataset.copy = v.textContent.trim(); } });
+$("#regalos").addEventListener("click", async e => {
   const c = e.target.closest("[data-copy]"); if (!c) return;
   try { await navigator.clipboard.writeText(c.dataset.copy); c.textContent = "¡Copiado!"; } catch { c.textContent = c.dataset.copy; }
   setTimeout(() => c.textContent = c.dataset.l || "Copiar", 1800);
@@ -434,9 +337,8 @@ $("#gform").addEventListener("submit", async e => {
   e.preventDefault();
   const f = e.target, d = Object.fromEntries(new FormData(f));
   if (!d.nombre?.trim()) { $("#gErr").textContent = "Escribí tu nombre."; return; }
-  const monto = cur.p ? "USD " + cur.p : (d.moneda || "USD") + " " + (d.libre || "libre");
   const b = f.querySelector("button"); b.disabled = true; b.textContent = "Enviando…";
-  try { await send({tipo:"regalo", nombre:d.nombre, experiencia:cur.t, monto, mensaje:d.mensaje||""}); f.hidden = true; $("#gOk").classList.add("show"); }
+  try { await send({tipo:"regalo", nombre:d.nombre, experiencia:"Luna de miel", monto:"", mensaje:d.mensaje||""}); f.hidden = true; $("#gOk").classList.add("show"); }
   catch { $("#gErr").textContent = "No se pudo enviar. Probá de nuevo."; b.disabled = false; b.textContent = "Enviar"; }
 });
 
@@ -444,13 +346,7 @@ $("#otra").addEventListener("click", () => {
   const f = $("#rsvp"); f.reset(); $("#detW").hidden = true; f.hidden = false; $("#rsvpOk").classList.remove("show");
   const b = f.querySelector("button[type=submit]"); b.disabled = false; b.textContent = "Confirmar asistencia"; f.nombre.focus();
 });
-// vistas por hash
-function route(){
-  const ex = location.hash === "#experiencias";
-  document.body.classList.toggle("exp", ex);
-  if (ex) scrollTo(0,0); onScroll();
-}
-addEventListener("hashchange", route); route();
+onScroll();
 }
 </script>
 </body>
