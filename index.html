@@ -60,8 +60,8 @@ nav a:hover{opacity:1;border-bottom:1px solid var(--vison2)}
 .count span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.8;margin-top:6px}
 
 /* palapa divider */
-.palapa{display:block;width:min(160px,44vw);height:auto;aspect-ratio:200/88;margin:0 auto 22px;color:var(--choc)}
-.dark .palapa{color:var(--glow)}
+.palapa{--logobg:var(--cream);display:block;width:min(170px,46vw);height:auto;aspect-ratio:200/88;margin:0 auto 22px;color:var(--choc)}
+.dark .palapa{color:var(--glow);--logobg:var(--choc)}.sand .palapa{--logobg:var(--sand)}
 
 /* cuando y donde */
 .grid3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:820px;margin-inline:auto;gap:clamp(18px,3vw,36px);margin-top:48px}
@@ -130,7 +130,8 @@ footer .n{font:400 34px "Bodoni Moda",serif;color:var(--cream)}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="sol" viewBox="0 -8 200 88"><g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
-<path d="M2 24 Q10 18 18 15 Q24 13 30 16 Q38 8 46 5 Q52 3 58 9 Q66 13 74 7 Q82 0 90 -1 Q96 -1 102 5 Q110 11 120 6 Q130 0 140 -2 Q148 -3 156 4 Q164 10 172 8 Q184 6 198 22" stroke-width="1.4"/><path d="M40 11 Q60 4 78 9 M108 9 Q126 2 146 5" stroke-width=".9" opacity=".7"/>
+<path d="M0 18 Q12 12 22 13 Q34 6 46 8 Q58 10 66 5 Q78 -2 92 2 Q102 5 110 3 Q124 -3 138 1 Q150 5 160 2 Q172 -1 184 5 Q192 9 200 11" stroke-width="1.3"/>
+<path d="M0 26 Q10 21 18 20 M182 19 Q192 20 200 24 M34 17 Q50 12 64 15 Q80 10 96 13 Q112 9 128 13 Q146 9 166 15" stroke-width=".8" opacity=".6"/>
 <path d="M22 20 H178 M22 22.5 H178" stroke-width="1"/><path d="M24 22.5 V27 H176 V22.5" stroke-width=".8"/><path d="M22 27 H178"/>
 <path d="M24 27 V60 M176 27 V60"/><path d="M24 55 H176" stroke-width=".7"/><path d="M22 60 H178"/>
 <path d="M30 55 V40 A10 10 0 0 1 50 40 V55"/>
@@ -156,14 +157,11 @@ footer .n{font:400 34px "Bodoni Moda",serif;color:var(--cream)}
 <path d="M89 61.5 H111 M87 63 H113" stroke-width=".8"/>
 <path d="M85 33 v2 M83.7 35 h2.6 l-.6 3 h-1.4z" stroke-width=".7" fill="currentColor" fill-opacity=".35"/>
 <path d="M115 33 v2 M113.7 35 h2.6 l-.6 3 h-1.4z" stroke-width=".7" fill="currentColor" fill-opacity=".35"/>
-
-
-
 <path d="M59 64 q0 -6 -.5 -11 M59 64 q1 -5 3 -10 M59 64 q-1 -5 -3.5 -9 M59 64 q2 -3 5.5 -7 M59 64 q-2 -3 -6 -6" stroke-width=".7"/><path d="M58.5 53 v-1.5 M62 54 l.6 -1.4 M55.5 55 l-.6 -1.4" stroke-width="1.4" opacity=".7"/>
 <path d="M141 64 q0 -6 -.5 -11 M141 64 q1 -5 3 -10 M141 64 q-1 -5 -3.5 -9 M141 64 q2 -3 5.5 -7 M141 64 q-2 -3 -6 -6" stroke-width=".7"/><path d="M140.5 53 v-1.5 M144 54 l.6 -1.4 M137.5 55 l-.6 -1.4" stroke-width="1.4" opacity=".7"/>
-<path d="M15 64 Q18 34.0 16.5 4" stroke-width="2.4"/><path d="M16.5 4 q-6.8 -0.8 -13.6 3.4"/><path d="M16.5 4 q6.8 -0.8 13.6 3.4"/><path d="M16.5 4 q-5.1 -7.6 -10.2 -3.4"/><path d="M16.5 4 q5.1 -7.6 10.2 -3.4"/><path d="M16.5 4 q-2.1 -11.9 -4.2 -7.6"/><path d="M16.5 4 q2.5 -11.9 5.1 -7.6"/><path d="M16.5 4 q-6.0 5.1 -11.9 9.3"/><path d="M16.5 4 q6.0 5.1 11.9 9.3"/><path d="M16.5 4 q-7.6 1.7 -14.4 7.6"/><path d="M16.5 4 q7.6 1.7 14.4 7.6"/>
-<path d="M185 64 Q182 34.0 183.5 4" stroke-width="2.4"/><path d="M183.5 4 q-6.8 -0.8 -13.6 3.4"/><path d="M183.5 4 q6.8 -0.8 13.6 3.4"/><path d="M183.5 4 q-5.1 -7.6 -10.2 -3.4"/><path d="M183.5 4 q5.1 -7.6 10.2 -3.4"/><path d="M183.5 4 q-2.1 -11.9 -4.2 -7.6"/><path d="M183.5 4 q2.5 -11.9 5.1 -7.6"/><path d="M183.5 4 q-6.0 5.1 -11.9 9.3"/><path d="M183.5 4 q6.0 5.1 11.9 9.3"/><path d="M183.5 4 q-7.6 1.7 -14.4 7.6"/><path d="M183.5 4 q7.6 1.7 14.4 7.6"/>
 <path d="M0 64 H200"/><path d="M30 70 Q100 67 170 70 M60 75 Q100 73 140 75" opacity=".5"/>
+<path d="M151.12 39.36 Q149.36 34.96 154.64 33.2 Q156.4 27.92 163.44 28.799999999999997 Q166.96 23.520000000000003 174 26.159999999999997 Q179.28 21.759999999999998 184.56 27.04 Q191.6 25.28 193.36 31.439999999999998 Q198.64 33.2 196.0 38.480000000000004 Q184.56 40.239999999999995 174 38.480000000000004 Q163.44 41.120000000000005 151.12 39.36Z" fill="var(--logobg,none)" stroke-width="1.1"/><path d="M174 64 Q173 55.2 175 48.16 Q176 44.64 170 39.36 M175 48.16 Q179 43.760000000000005 183 40.239999999999995 M173 42.879999999999995 Q165 40.239999999999995 161 38.480000000000004 M176 64 Q177 56.96 176 51.68" stroke-width="1.4"/>
+<path d="M12 64 Q13 56.8 11 51.4 M12 57.7 Q16 55.0 18 51.4" stroke-width="1.1"/><path d="M3.0 50.5 Q3.9000000000000004 45.099999999999994 10.2 45.099999999999994 Q13.8 41.5 18.3 45.099999999999994 Q23.700000000000003 46.0 21.9 51.4 Q12 53.2 3.0 50.5Z" stroke-width="1"/>
 </g></symbol>
 </svg>
 
