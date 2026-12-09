@@ -221,7 +221,7 @@ footer .n{font:400 34px "Bodoni Moda",serif;color:var(--cream)}
       <div class="err" id="rsvpErr" role="alert"></div>
       <button class="btn solid" type="submit">Confirmar asistencia</button>
     </form>
-    <div class="ok" id="rsvpOk" role="status"><h3>¡Gracias!</h3><p>Recibimos tu respuesta. Nos vemos el 13 de febrero.</p><button class="btn" type="button" id="otra">Completar para otra persona</button></div>
+    <div class="ok" id="rsvpOk" role="status"><h3>¡Gracias!</h3><p>Recibimos tu respuesta. Nos vemos el 13 de febrero.</p></div>
   </div>
 </section>
 
@@ -350,10 +350,7 @@ $("#gform").addEventListener("submit", async e => {
   catch { $("#gErr").textContent = "No se pudo enviar. Probá de nuevo."; b.disabled = false; b.textContent = "Enviar"; }
 });
 
-$("#otra").addEventListener("click", () => {
-  const f = $("#rsvp"); f.reset(); $("#detW").hidden = true; f.hidden = false; $("#rsvpOk").classList.remove("show");
-  const b = f.querySelector("button[type=submit]"); b.disabled = false; b.textContent = "Confirmar asistencia"; f.nombre.focus();
-});
+
 onScroll();
 }
 </script>
